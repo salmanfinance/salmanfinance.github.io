@@ -2,2144 +2,408 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Salmanul Faris | Senior Accountant | Finance Professional</title>
-
-<meta name="description" content="Official portfolio of Salmanul Faris, Senior Accountant and Finance Professional with experience in accounting, finance operations, ERP systems, reporting and business support across India and the UAE.">
-
-<meta name="keywords" content="Salmanul Faris, Senior Accountant, Finance Professional, Accountant UAE, Accounting ERP Specialist, Tally, SAP FICO, Zoho Books, QuickBooks">
-
+<meta name="description" content="Salmanul Faris - Senior Accountant, Finance Professional and Accounting & ERP Specialist with 5+ years of experience in India and the UAE.">
+<meta property="og:title" content="Salmanul Faris | Salman Finance">
+<meta property="og:description" content="Senior Accountant | Finance Professional | Accounting & ERP Specialist">
+<meta property="og:type" content="website">
 <style>
-
-/* =========================
-   GLOBAL
-========================= */
-
-*{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
-}
-
-html{
-    scroll-behavior:smooth;
-}
-
-body{
-    font-family:Arial, Helvetica, sans-serif;
-    background:#f5f7fa;
-    color:#273444;
-    line-height:1.7;
-}
-
-a{
-    text-decoration:none;
-}
-
-.container{
-    width:90%;
-    max-width:1200px;
-    margin:auto;
-}
-
-section{
-    padding:85px 0;
-}
-
-.section-title{
-    text-align:center;
-    margin-bottom:50px;
-}
-
-.section-title h2{
-    font-size:38px;
-    color:#071d35;
-    margin-bottom:12px;
-}
-
-.section-title span{
-    display:block;
-    width:60px;
-    height:4px;
-    background:#c9a227;
-    margin:15px auto;
-    border-radius:10px;
-}
-
-.section-title p{
-    color:#697586;
-    max-width:700px;
-    margin:auto;
-}
-
-
-/* =========================
-   HEADER
-========================= */
-
-header{
-    position:sticky;
-    top:0;
-    z-index:1000;
-    background:#071d35;
-    box-shadow:0 4px 20px rgba(0,0,0,0.15);
-}
-
-.navbar{
-    width:90%;
-    max-width:1250px;
-    margin:auto;
-    min-height:78px;
-    display:flex;
-    justify-content:space-between;
-    align-items:center;
-}
-
-.logo{
-    font-size:27px;
-    font-weight:bold;
-    color:white;
-}
-
-.logo span{
-    color:#d4af37;
-}
-
-nav{
-    display:flex;
-    align-items:center;
-    gap:25px;
-}
-
-nav a{
-    color:white;
-    font-size:15px;
-    transition:0.3s;
-}
-
-nav a:hover{
-    color:#d4af37;
-}
-
-
-/* =========================
-   HERO
-========================= */
-
-.hero{
-    background:
-    linear-gradient(135deg,#071d35 0%,#0d2d4f 60%,#102f4e 100%);
-    color:white;
-    padding:100px 0;
-    overflow:hidden;
-}
-
-.hero-content{
-    width:90%;
-    max-width:1200px;
-    margin:auto;
-    display:flex;
-    align-items:center;
-    justify-content:space-between;
-    gap:70px;
-}
-
-.hero-text{
-    flex:1;
-}
-
-.hero-text .small-title{
-    color:#d4af37;
-    font-weight:bold;
-    letter-spacing:2px;
-    text-transform:uppercase;
-    margin-bottom:15px;
-}
-
-.hero-text h1{
-    font-size:58px;
-    line-height:1.1;
-    margin-bottom:20px;
-}
-
-.hero-text h1 span{
-    color:#d4af37;
-}
-
-.hero-text h2{
-    font-size:23px;
-    font-weight:normal;
-    color:#e5e7eb;
-    margin-bottom:25px;
-}
-
-.hero-text p{
-    font-size:18px;
-    color:#d7dee8;
-    max-width:700px;
-}
-
-.hero-buttons{
-    margin-top:35px;
-}
-
-.btn{
-    display:inline-block;
-    padding:13px 27px;
-    border-radius:30px;
-    margin-right:10px;
-    margin-bottom:10px;
-    font-weight:bold;
-    transition:0.3s;
-}
-
-.btn-gold{
-    background:#d4af37;
-    color:#071d35;
-}
-
-.btn-gold:hover{
-    background:#f0d36a;
-    transform:translateY(-3px);
-}
-
-.btn-outline{
-    border:1px solid #d4af37;
-    color:white;
-}
-
-.btn-outline:hover{
-    background:#d4af37;
-    color:#071d35;
-}
-
-.profile-container{
-    width:330px;
-    height:330px;
-    border-radius:50%;
-    padding:8px;
-    background:#d4af37;
-    flex-shrink:0;
-    box-shadow:0 20px 50px rgba(0,0,0,0.35);
-}
-
-.profile-container img{
-    width:100%;
-    height:100%;
-    border-radius:50%;
-    object-fit:cover;
-    object-position:center 15%;
-    display:block;
-    background:#ddd;
-}
-
-
-/* =========================
-   QUICK STATS
-========================= */
-
-.stats{
-    background:white;
-    margin-top:-35px;
-    position:relative;
-    z-index:5;
-}
-
-.stats-grid{
-    width:90%;
-    max-width:1050px;
-    margin:auto;
-    display:grid;
-    grid-template-columns:repeat(4,1fr);
-    background:white;
-    border-radius:15px;
-    box-shadow:0 10px 35px rgba(0,0,0,0.10);
-    overflow:hidden;
-}
-
-.stat{
-    text-align:center;
-    padding:28px 15px;
-    border-right:1px solid #e5e7eb;
-}
-
-.stat:last-child{
-    border-right:none;
-}
-
-.stat h3{
-    color:#071d35;
-    font-size:28px;
-}
-
-.stat p{
-    color:#697586;
-    font-size:14px;
-}
-
-
-/* =========================
-   ABOUT
-========================= */
-
-.about{
-    background:white;
-}
-
-.about-grid{
-    display:grid;
-    grid-template-columns:1.3fr 0.7fr;
-    gap:55px;
-    align-items:center;
-}
-
-.about-text p{
-    margin-bottom:18px;
-    color:#4b5563;
-    font-size:17px;
-}
-
-.about-text strong{
-    color:#071d35;
-}
-
-.about-photo{
-    display:flex;
-    justify-content:center;
-    align-items:center;
-}
-
-.about-photo img{
-    width:100%;
-    max-width:330px;
-    height:380px;
-    object-fit:cover;
-    object-position:center;
-    border-radius:18px;
-    box-shadow:0 15px 35px rgba(0,0,0,0.15);
-}
-
-.about-box{
-    background:#071d35;
-    color:white;
-    padding:35px;
-    border-radius:18px;
-    box-shadow:0 15px 35px rgba(7,29,53,0.20);
-    margin-top:10px;
-}
-
-.about-box h3{
-    color:#d4af37;
-    margin-bottom:20px;
-    font-size:24px;
-}
-
-.about-box ul{
-    list-style:none;
-}
-
-.about-box li{
-    padding:10px 0;
-    border-bottom:1px solid rgba(255,255,255,0.12);
-}
-
-.about-box li:last-child{
-    border-bottom:none;
-}
-
-
-/* =========================
-   EXPERIENCE
-========================= */
-
-.experience{
-    background:#f5f7fa;
-}
-
-.timeline{
-    max-width:1000px;
-    margin:auto;
-}
-
-.experience-card{
-    background:white;
-    padding:32px;
-    margin-bottom:25px;
-    border-left:5px solid #d4af37;
-    border-radius:10px;
-    box-shadow:0 7px 25px rgba(0,0,0,0.07);
-}
-
-.experience-card h3{
-    color:#071d35;
-    font-size:22px;
-    margin-bottom:5px;
-}
-
-.company{
-    color:#b08b20;
-    font-weight:bold;
-    margin-bottom:5px;
-}
-
-.duration{
-    color:#8a94a3;
-    font-size:14px;
-    margin-bottom:15px;
-}
-
-.experience-card p{
-    color:#4b5563;
-}
-
-.experience-card ul{
-    margin:15px 0 0 20px;
-    color:#4b5563;
-}
-
-
-/* =========================
-   SKILLS
-========================= */
-
-.skills{
-    background:white;
-}
-
-.skill-grid{
-    display:grid;
-    grid-template-columns:repeat(3,1fr);
-    gap:25px;
-}
-
-.skill-card{
-    background:#f8fafc;
-    padding:30px;
-    border-radius:15px;
-    border:1px solid #e5e7eb;
-    transition:0.3s;
-}
-
-.skill-card:hover{
-    transform:translateY(-6px);
-    box-shadow:0 12px 30px rgba(0,0,0,0.08);
-}
-
-.skill-card h3{
-    color:#071d35;
-    margin-bottom:18px;
-    font-size:21px;
-}
-
-.skill-card ul{
-    list-style:none;
-}
-
-.skill-card li{
-    padding:7px 0;
-    color:#4b5563;
-}
-
-.skill-card li::before{
-    content:"✓";
-    color:#c9a227;
-    font-weight:bold;
-    margin-right:8px;
-}
-
-
-/* =========================
-   SOFTWARE
-========================= */
-
-.software{
-    background:#071d35;
-    color:white;
-}
-
-.software .section-title h2{
-    color:white;
-}
-
-.software .section-title p{
-    color:#cbd5e1;
-}
-
-.software-grid{
-    display:grid;
-    grid-template-columns:repeat(4,1fr);
-    gap:20px;
-}
-
-.software-card{
-    text-align:center;
-    padding:28px 15px;
-    border:1px solid rgba(255,255,255,0.15);
-    border-radius:12px;
-    background:rgba(255,255,255,0.05);
-}
-
-.software-card h3{
-    color:#d4af37;
-    margin-bottom:8px;
-}
-
-.software-card p{
-    color:#cbd5e1;
-    font-size:14px;
-}
-
-
-/* =========================
-   EDUCATION
-========================= */
-
-.education{
-    background:#f5f7fa;
-}
-
-.education-grid{
-    display:grid;
-    grid-template-columns:1fr 1fr;
-    gap:30px;
-}
-
-.edu-card{
-    background:white;
-    padding:30px;
-    border-radius:15px;
-    box-shadow:0 7px 25px rgba(0,0,0,0.06);
-}
-
-.edu-card h3{
-    color:#071d35;
-    margin-bottom:10px;
-}
-
-.edu-card .year{
-    color:#c19a27;
-    font-weight:bold;
-    margin-bottom:15px;
-}
-
-.edu-card p{
-    color:#596575;
-}
-
-
-/* =========================
-   AWARDS
-========================= */
-
-.awards{
-    background:white;
-}
-
-.award-grid{
-    display:grid;
-    grid-template-columns:repeat(2,1fr);
-    gap:30px;
-}
-
-.award-card{
-    background:#f8fafc;
-    border-radius:16px;
-    overflow:hidden;
-    border:1px solid #e5e7eb;
-    box-shadow:0 8px 25px rgba(0,0,0,0.07);
-}
-
-.award-image{
-    width:100%;
-    height:350px;
-    background:#e5e7eb;
-    display:flex;
-    justify-content:center;
-    align-items:center;
-    overflow:hidden;
-}
-
-.award-image img{
-    width:100%;
-    height:100%;
-    object-fit:contain;
-    display:block;
-}
-
-.award-content{
-    padding:25px;
-}
-
-.badge{
-    display:inline-block;
-    background:#d4af37;
-    color:#071d35;
-    padding:5px 13px;
-    border-radius:20px;
-    font-size:12px;
-    font-weight:bold;
-    margin-bottom:12px;
-}
-
-.award-content h3{
-    color:#071d35;
-    font-size:23px;
-    margin-bottom:8px;
-}
-
-.award-content p{
-    color:#596575;
-}
-
-
-/* =========================
-   CERTIFICATIONS
-========================= */
-
-.certifications{
-    background:#f5f7fa;
-}
-
-.cert-grid{
-    display:grid;
-    grid-template-columns:repeat(3,1fr);
-    gap:25px;
-}
-
-.cert-card{
-    background:white;
-    padding:28px;
-    border-radius:15px;
-    box-shadow:0 7px 22px rgba(0,0,0,0.06);
-    border-top:4px solid #d4af37;
-}
-
-.cert-card h3{
-    color:#071d35;
-    margin-bottom:10px;
-}
-
-.cert-card p{
-    color:#64748b;
-}
-
-
-/* =========================
-   SERVICES
-========================= */
-
-.services{
-    background:white;
-}
-
-.service-grid{
-    display:grid;
-    grid-template-columns:repeat(3,1fr);
-    gap:25px;
-}
-
-.service-card{
-    padding:32px;
-    border-radius:15px;
-    background:#f8fafc;
-    border:1px solid #e5e7eb;
-    text-align:center;
-}
-
-.service-icon{
-    font-size:38px;
-    margin-bottom:15px;
-}
-
-.service-card h3{
-    color:#071d35;
-    margin-bottom:10px;
-}
-
-.service-card p{
-    color:#64748b;
-}
-
-
-/* =========================
-   BLOG
-========================= */
-
-.blog{
-    background:#f5f7fa;
-}
-
-.blog-grid{
-    display:grid;
-    grid-template-columns:repeat(3,1fr);
-    gap:25px;
-}
-
-.blog-card{
-    background:white;
-    padding:30px;
-    border-radius:15px;
-    box-shadow:0 7px 25px rgba(0,0,0,0.07);
-    transition:0.3s;
-}
-
-.blog-card:hover{
-    transform:translateY(-6px);
-}
-
-.blog-tag{
-    color:#b08b20;
-    font-size:13px;
-    font-weight:bold;
-    text-transform:uppercase;
-}
-
-.blog-card h3{
-    color:#071d35;
-    margin:12px 0;
-    font-size:21px;
-}
-
-.blog-card p{
-    color:#64748b;
-    margin-bottom:18px;
-}
-
-.read-more{
-    color:#b08b20;
-    font-weight:bold;
-}
-
-
-/* =========================
-   GALLERY
-========================= */
-
-.gallery{
-    background:white;
-}
-
-.gallery-grid{
-    display:grid;
-    grid-template-columns:repeat(3,1fr);
-    gap:25px;
-}
-
-.gallery-item{
-    background:#f5f7fa;
-    border-radius:15px;
-    overflow:hidden;
-    height:280px;
-    border:1px solid #e5e7eb;
-}
-
-.gallery-item img{
-    width:100%;
-    height:100%;
-    object-fit:cover;
-    transition:0.4s;
-}
-
-.gallery-item:hover img{
-    transform:scale(1.05);
-}
-
-
-/* =========================
-   CONTACT
-========================= */
-
-.contact{
-    background:#071d35;
-    color:white;
-}
-
-.contact .section-title h2{
-    color:white;
-}
-
-.contact .section-title p{
-    color:#cbd5e1;
-}
-
-.contact-box{
-    max-width:850px;
-    margin:auto;
-    background:white;
-    color:#333;
-    padding:40px;
-    border-radius:18px;
-    text-align:center;
-    box-shadow:0 15px 40px rgba(0,0,0,0.2);
-}
-
-.contact-box p{
-    margin-bottom:10px;
-}
-
-.contact-links{
-    margin-top:25px;
-}
-
-.contact-links a{
-    display:inline-block;
-    margin:7px;
-}
-
-
-/* =========================
-   FOOTER
-========================= */
-
-footer{
-    background:#041426;
-    color:#cbd5e1;
-    text-align:center;
-    padding:35px 20px;
-}
-
-footer .footer-logo{
-    color:white;
-    font-size:25px;
-    font-weight:bold;
-    margin-bottom:10px;
-}
-
-footer .footer-logo span{
-    color:#d4af37;
-}
-
-footer p{
-    margin:5px 0;
-    font-size:14px;
-}
-
-
-/* =========================
-   WHATSAPP
-========================= */
-
-.whatsapp{
-    position:fixed;
-    right:22px;
-    bottom:22px;
-    background:#25D366;
-    color:white;
-    padding:14px 22px;
-    border-radius:35px;
-    font-weight:bold;
-    box-shadow:0 6px 20px rgba(0,0,0,0.2);
-    z-index:999;
-}
-
-.whatsapp:hover{
-    background:#1ebe5d;
-}
-
-
-/* =========================
-   MOBILE
-========================= */
-
-@media(max-width:900px){
-
-    nav{
-        gap:12px;
-    }
-
-    nav a{
-        font-size:13px;
-    }
-
-    .hero-content{
-        flex-direction:column-reverse;
-        text-align:center;
-    }
-
-    .hero-text p{
-        margin:auto;
-    }
-
-    .profile-container{
-        width:270px;
-        height:270px;
-    }
-
-    .hero-text h1{
-        font-size:45px;
-    }
-
-    .stats-grid{
-        grid-template-columns:repeat(2,1fr);
-    }
-
-    .stat:nth-child(2){
-        border-right:none;
-    }
-
-    .about-grid,
-    .education-grid{
-        grid-template-columns:1fr;
-    }
-
-    .about-photo{
-        order:2;
-    }
-
-    .about-text{
-        order:1;
-    }
-
-    .about-photo img{
-        max-width:330px;
-        height:380px;
-    }
-
-    .skill-grid,
-    .cert-grid,
-    .service-grid,
-    .blog-grid,
-    .gallery-grid{
-        grid-template-columns:repeat(2,1fr);
-    }
-
-    .software-grid{
-        grid-template-columns:repeat(2,1fr);
-    }
-
-    .award-grid{
-        grid-template-columns:1fr;
-    }
-}
-
-
-@media(max-width:600px){
-
-    section{
-        padding:60px 0;
-    }
-
-    .navbar{
-        flex-direction:column;
-        padding:18px 0;
-        gap:15px;
-    }
-
-    nav{
-        flex-wrap:wrap;
-        justify-content:center;
-    }
-
-    nav a{
-        font-size:12px;
-    }
-
-    .hero{
-        padding:70px 0;
-    }
-
-    .hero-text h1{
-        font-size:39px;
-    }
-
-    .hero-text h2{
-        font-size:19px;
-    }
-
-    .hero-text p{
-        font-size:16px;
-    }
-
-    .profile-container{
-        width:230px;
-        height:230px;
-    }
-
-    .section-title h2{
-        font-size:30px;
-    }
-
-    .stats-grid{
-        grid-template-columns:1fr 1fr;
-    }
-
-    .skill-grid,
-    .cert-grid,
-    .service-grid,
-    .blog-grid,
-    .gallery-grid,
-    .software-grid{
-        grid-template-columns:1fr;
-    }
-
-    .about-photo img{
-        max-width:280px;
-        height:340px;
-    }
-
-    .award-image{
-        height:280px;
-    }
-
-    .contact-box{
-        padding:25px;
-        margin:0 15px;
-    }
-
-    .whatsapp{
-        right:15px;
-        bottom:15px;
-        padding:12px 18px;
-    }
-}
-
+:root{--bg:#07142a;--bg2:#0b1f3f;--card:rgba(255,255,255,.055);--line:rgba(255,255,255,.12);--text:#eaf0fb;--muted:#a3b1cc;--gold:#d4af37;--gold2:#f0d27a;--teal:#38e0c4}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.65;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+section{padding:86px 0;position:relative}
+.alt{background:var(--bg2)}
+h2{font-size:clamp(1.7rem,3.5vw,2.4rem);margin-bottom:10px}
+h2 span,.grad{background:linear-gradient(90deg,var(--gold),var(--gold2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{color:var(--muted);max-width:680px;margin-bottom:34px}
+.center{text-align:center}.center .sub{margin-left:auto;margin-right:auto}
+.tag{display:inline-block;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-bottom:10px;font-weight:600}
+nav{position:fixed;top:0;left:0;right:0;z-index:50;background:rgba(7,20,42,.78);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font-weight:700;font-size:1.15rem}.logo b{color:var(--gold)}
+nav ul{display:flex;gap:20px;list-style:none;font-size:.9rem;color:var(--muted)}
+nav ul a:hover{color:var(--gold)}
+.burger{display:none;background:none;border:1px solid var(--line);color:var(--text);padding:6px 10px;border-radius:8px;font-size:1rem}
+@media(max-width:900px){nav ul{display:none;position:absolute;top:64px;left:0;right:0;flex-direction:column;background:var(--bg2);padding:18px 22px;gap:14px;border-bottom:1px solid var(--line)}nav ul.open{display:flex}.burger{display:block}}
+#hero{min-height:100vh;display:flex;align-items:center;padding-top:90px;overflow:hidden;position:relative;background:radial-gradient(900px 520px at 78% 40%,rgba(212,175,55,.14),transparent 60%),radial-gradient(700px 400px at 5% 90%,rgba(56,224,196,.08),transparent 60%),linear-gradient(180deg,#06122a,#0a1f3d)}
+#c3d{position:absolute;right:0;top:0;width:58%;height:100%;z-index:1}
+#hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:30px;align-items:center;position:relative;z-index:2;width:100%}
+.hero-text h1{font-size:clamp(2.4rem,5.6vw,4rem);line-height:1.1;margin:6px 0 10px}
+.hero-text h1 span{background:linear-gradient(90deg,var(--gold),var(--gold2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero-text h2{font-size:clamp(1.05rem,2vw,1.35rem);font-weight:400;color:#dbe5f7;margin-bottom:12px}
+.typed{color:var(--teal);font-weight:600;min-height:1.7em;margin-bottom:12px}
+.hero-text p{color:var(--muted);max-width:520px;margin-bottom:26px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{padding:12px 24px;border-radius:999px;font-weight:600;font-size:.95rem;border:1px solid var(--gold);transition:.25s;display:inline-block}
+.btn.primary{background:var(--gold);color:#1a1405;box-shadow:0 8px 28px rgba(212,175,55,.28)}
+.btn:hover{transform:translateY(-3px)}
+.btn.ghost:hover{background:rgba(212,175,55,.12)}
+.photo-wrap{display:flex;justify-content:center;perspective:900px}
+.photo{width:min(330px,70vw);aspect-ratio:1;border-radius:50%;border:7px solid var(--gold);object-fit:cover;box-shadow:0 30px 70px rgba(0,0,0,.55),0 0 0 14px rgba(212,175,55,.12);transition:transform .15s ease;will-change:transform}
+@media(max-width:900px){#hero .wrap{grid-template-columns:1fr}#c3d{width:100%;opacity:.4}.photo-wrap{order:-1}}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);margin-top:-52px;position:relative;z-index:3;background:#fff;color:#0a1f3d;border-radius:20px;box-shadow:0 24px 60px rgba(0,0,0,.45);overflow:hidden}
+.stat{padding:24px;text-align:center;border-right:1px solid #e6eaf2}.stat:last-child{border:0}
+.stat b{font-size:2rem;display:block;color:#0a1f3d}.stat small{color:#6b7893}
+@media(max-width:700px){.stats{grid-template-columns:repeat(2,1fr)}.stat:nth-child(2){border-right:0}}
+.grid{display:grid;gap:18px}.g2{grid-template-columns:repeat(2,1fr)}.g3{grid-template-columns:repeat(3,1fr)}.g4{grid-template-columns:repeat(4,1fr)}
+@media(max-width:900px){.g3,.g4{grid-template-columns:repeat(2,1fr)}}@media(max-width:620px){.g2,.g3,.g4{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px;transition:transform .15s ease,border-color .3s;transform-style:preserve-3d;will-change:transform;display:block}
+.card:hover{border-color:rgba(212,175,55,.6)}
+.card h3{margin-bottom:8px;font-size:1.08rem}.card p,.card li{color:var(--muted);font-size:.94rem}.card ul{padding-left:18px}
+.ico{font-size:1.8rem;margin-bottom:10px;display:inline-block;transform:translateZ(30px)}
+.about-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:34px;align-items:start}
+.about-grid p{color:var(--muted);margin-bottom:14px}.about-grid p strong{color:var(--text)}
+.about-grid img{width:100%;border-radius:22px;border:1px solid var(--line);box-shadow:0 20px 50px rgba(0,0,0,.45)}
+@media(max-width:860px){.about-grid{grid-template-columns:1fr}}
+.focus{background:linear-gradient(160deg,#0f2a52,#0a1d3a);border:1px solid var(--line);border-radius:18px;padding:20px;margin-top:18px}
+.focus h3{color:var(--gold);margin-bottom:8px}.focus ul{list-style:none;display:grid;grid-template-columns:repeat(2,1fr);gap:6px 16px}
+.focus li{color:var(--muted);font-size:.92rem}.focus li::before{content:"✓ ";color:var(--teal)}
+@media(max-width:560px){.focus ul{grid-template-columns:1fr}}
+.timeline{position:relative;padding-left:28px;border-left:2px solid var(--line)}
+.job{position:relative;margin-bottom:28px}
+.job::before{content:"";position:absolute;left:-37px;top:10px;width:16px;height:16px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 5px rgba(212,175,55,.2)}
+.job .where{color:var(--gold2);font-size:.92rem;margin-bottom:4px}
+.badge{display:inline-block;font-size:.75rem;padding:3px 12px;border-radius:999px;background:rgba(212,175,55,.15);color:var(--gold2);margin-bottom:10px}
+.job ul{columns:2;column-gap:30px}.job li{margin-bottom:5px;break-inside:avoid}
+@media(max-width:700px){.job ul{columns:1}}
+.skill-list{list-style:none;padding:0!important}.skill-list li::before{content:"✓ ";color:var(--teal)}
+.sw h3{color:var(--text)}.sw p{color:var(--gold2)}
+.award{display:grid;grid-template-columns:.9fr 1.1fr;gap:26px;align-items:center}
+.award img{width:100%;border-radius:18px;border:1px solid var(--line)}
+@media(max-width:760px){.award{grid-template-columns:1fr}}
+.gal{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.gal img{width:100%;height:240px;object-fit:cover;border-radius:16px;border:1px solid var(--line);transition:.3s}
+.gal img:hover{transform:scale(1.03)}
+@media(max-width:700px){.gal{grid-template-columns:1fr}}
+.tool label{display:block;font-size:.85rem;color:var(--muted);margin:12px 0 6px}
+.tool input,.tool select{width:100%;padding:12px 14px;border-radius:12px;border:1px solid var(--line);background:rgba(0,0,0,.35);color:var(--text);font-size:1rem}
+.tool input:focus,.tool select:focus{outline:2px solid var(--gold);border-color:transparent}
+.result{margin-top:16px;padding:14px;border-radius:14px;background:rgba(212,175,55,.08);border:1px solid rgba(212,175,55,.28);font-size:.95rem}
+.result b{color:var(--gold2)}.note{font-size:.78rem;color:var(--muted);margin-top:10px}
+.news-item{display:block;padding:16px 18px;border:1px solid var(--line);border-radius:16px;background:var(--card);margin-bottom:12px;transition:.25s}
+.news-item:hover{border-color:var(--gold);transform:translateX(6px)}
+.news-item small{color:var(--teal)}.news-item div{margin-top:4px}
+.official a{display:flex;justify-content:space-between;align-items:center}.official a span{color:var(--gold)}
+#newsStatus{color:var(--muted);font-size:.9rem;margin-bottom:12px}
+.contact-card{max-width:640px;margin:0 auto;text-align:left}
+.contact-card p{color:var(--text);margin-bottom:8px}
+.contact .btns{justify-content:center;margin-top:20px}
+footer{padding:34px 0;text-align:center;color:var(--muted);font-size:.88rem;border-top:1px solid var(--line)}
+footer b{color:var(--text);display:block;font-size:1.05rem}
+.wa{position:fixed;right:18px;bottom:18px;z-index:60;background:#25d366;color:#fff;font-weight:700;padding:12px 18px;border-radius:999px;box-shadow:0 10px 30px rgba(0,0,0,.4);transition:.25s}
+.wa:hover{transform:translateY(-3px) scale(1.04)}
+.rv{opacity:0;transform:translateY(34px);transition:opacity .8s ease,transform .8s ease}.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
 </style>
 </head>
-
-
 <body>
+<nav><div class="wrap">
+  <a href="#hero" class="logo">Salman <b>Finance</b></a>
+  <button class="burger" id="burger" aria-label="Menu">☰</button>
+  <ul id="menu">
+    <li><a href="#about">About</a></li><li><a href="#experience">Experience</a></li><li><a href="#skills">Skills</a></li>
+    <li><a href="#education">Education</a></li><li><a href="#awards">Awards</a></li><li><a href="#tools">UAE Tools</a></li>
+    <li><a href="#news">News</a></li><li><a href="#blog">Blog</a></li><li><a href="#contact">Contact</a></li>
+  </ul>
+</div></nav>
 
-
-<!-- =========================
-     HEADER
-========================= -->
-
-<header>
-
-<div class="navbar">
-
-<div class="logo">
-Salman <span>Finance</span>
-</div>
-
-<nav>
-<a href="#about">About</a>
-<a href="#experience">Experience</a>
-<a href="#skills">Skills</a>
-<a href="#education">Education</a>
-<a href="#awards">Awards</a>
-<a href="#blog">Blog</a>
-<a href="#contact">Contact</a>
-</nav>
-
-</div>
-
+<header id="hero">
+  <canvas id="c3d" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <div class="hero-text">
+      <span class="tag">Senior Accountant • Finance Professional</span>
+      <h1>Salmanul <span>Faris</span></h1>
+      <h2>Senior Accountant | Finance Professional | Accounting & ERP Specialist</h2>
+      <div class="typed" id="typed"></div>
+      <p>A practical finance professional with 5+ years of experience across accounting, financial operations, reporting, ERP systems and business support in India and the UAE.</p>
+      <div class="btns">
+        <a class="btn primary" href="#contact">Contact Me</a>
+        <a class="btn ghost" href="cv/Salmanul-Faris-CV.pdf">Download CV</a>
+        <a class="btn ghost" href="https://www.linkedin.com/in/salmanulfaris786" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+    <div class="photo-wrap"><img class="photo" id="heroPhoto" src="profile.png" alt="Salmanul Faris"></div>
+  </div>
 </header>
 
-
-
-<!-- =========================
-     HERO
-========================= -->
-
-<section class="hero">
-
-<div class="hero-content">
-
-<div class="hero-text">
-
-<div class="small-title">
-Senior Accountant • Finance Professional
+<div class="wrap">
+  <div class="stats rv">
+    <div class="stat"><b data-n="5" data-s="+">0</b><small>Years Experience</small></div>
+    <div class="stat"><b data-n="3" data-s="+">0</b><small>Business Environments</small></div>
+    <div class="stat"><b data-n="7" data-s="+">0</b><small>Accounting Systems</small></div>
+    <div class="stat"><b data-n="2" data-s="">0</b><small>Countries Experience</small></div>
+  </div>
 </div>
 
-<h1>
-Salmanul <span>Faris</span>
-</h1>
-
-<h2>
-Senior Accountant | Finance Professional | Accounting & ERP Specialist
-</h2>
-
-<p>
-A practical finance professional with 5+ years of experience across
-accounting, financial operations, reporting, ERP systems and business support
-in India and the UAE.
-</p>
-
-<div class="hero-buttons">
-
-<a class="btn btn-gold" href="#contact">
-Contact Me
-</a>
-
-<a class="btn btn-outline" href="cv/Salmanul-Faris-CV.pdf">
-Download CV
-</a>
-
-<a class="btn btn-outline"
-href="https://www.linkedin.com/in/salmanulfaris786"
-target="_blank">
-LinkedIn
-</a>
-
-</div>
-
-</div>
-
-
-<div class="profile-container">
-
-<img src="profile.png" alt="Salmanul Faris">
-
-</div>
-
-</div>
-
+<section id="about">
+  <div class="wrap">
+    <div class="center"><span class="tag">About</span><h2>About <span>Me</span></h2>
+    <p class="sub">A professional journey built through practical accounting experience, continuous learning and exposure to different business environments.</p></div>
+    <div class="about-grid">
+      <div class="rv">
+        <p>I am <strong>Salmanul Faris</strong>, a Senior Accountant and Finance Professional with more than 5 years of practical experience in accounting, finance operations, reporting and business support across India and the UAE.</p>
+        <p>My professional journey started in Kerala, India, where I gained practical experience in accounting, online sales coordination and business operations within a manufacturing environment. This early experience helped me understand that accounting is not only about entering transactions, but also about understanding how a business actually operates.</p>
+        <p>After moving to the UAE, I expanded my experience in finance and accounting within manufacturing and other business environments. My responsibilities have included financial reporting, general ledger management, bank reconciliation, accounts payable, accounts receivable, supplier and customer follow-up, ageing analysis, cash flow monitoring, expense control and VAT-related support.</p>
+        <p>Currently, I work across <strong>Werner Generators LLC, Exigen LLC and Radiant Energy</strong>, supporting accounting and finance activities across manufacturing, trading and rental business operations.</p>
+        <p>I have developed practical exposure to accounting platforms and ERP tools including <strong>Tally Prime, Tally ERP, Zoho Books, QuickBooks, Peachtree, SAP FICO and Microsoft Excel</strong>.</p>
+        <p>My objective through this website is to build a professional knowledge and career portfolio where I can document my experience, share useful accounting and finance articles, showcase certifications and achievements, and connect with professionals, businesses and future opportunities.</p>
+        <div class="focus"><h3>Professional Focus</h3><ul>
+          <li>Financial Accounting & Reporting</li><li>Accounts Payable & Receivable</li><li>Bank & Ledger Reconciliation</li><li>Cash Flow & Expense Monitoring</li>
+          <li>VAT & Finance Compliance Support</li><li>ERP & Accounting Software</li><li>Excel-Based Financial Reporting</li><li>Business Finance Operations</li></ul></div>
+      </div>
+      <img class="rv tilt" src="photo.png" alt="Salmanul Faris">
+    </div>
+  </div>
 </section>
 
-
-
-<!-- =========================
-     STATS
-========================= -->
-
-<div class="stats">
-
-<div class="stats-grid">
-
-<div class="stat">
-<h3>5+</h3>
-<p>Years Experience</p>
-</div>
-
-<div class="stat">
-<h3>3+</h3>
-<p>Business Environments</p>
-</div>
-
-<div class="stat">
-<h3>7+</h3>
-<p>Accounting Systems</p>
-</div>
-
-<div class="stat">
-<h3>2</h3>
-<p>Countries Experience</p>
-</div>
-
-</div>
-
-</div>
-
-
-
-<!-- =========================
-     ABOUT
-========================= -->
-
-<section id="about" class="about">
-
-<div class="container">
-
-<div class="section-title">
-
-<h2>About Me</h2>
-<span></span>
-
-<p>
-A professional journey built through practical accounting experience,
-continuous learning and exposure to different business environments.
-</p>
-
-</div>
-
-
-<div class="about-grid">
-
-
-<!-- LEFT SIDE -->
-
-<div class="about-text">
-
-<p>
-I am <strong>Salmanul Faris</strong>, a Senior Accountant and Finance
-Professional with more than 5 years of practical experience in accounting,
-finance operations, reporting and business support across India and the UAE.
-</p>
-
-<p>
-My professional journey started in Kerala, India, where I gained practical
-experience in accounting, online sales coordination and business operations
-within a manufacturing environment. This early experience helped me understand
-that accounting is not only about entering transactions, but also about
-understanding how a business actually operates.
-</p>
-
-<p>
-After moving to the UAE, I expanded my experience in finance and accounting
-within manufacturing and other business environments. My responsibilities have
-included financial reporting, general ledger management, bank reconciliation,
-accounts payable, accounts receivable, supplier and customer follow-up,
-ageing analysis, cash flow monitoring, expense control and VAT-related support.
-</p>
-
-<p>
-Currently, I work across <strong>Werner Generators LLC, Exigen LLC and
-Radiant Energy</strong>, supporting accounting and finance activities across
-manufacturing, trading and rental business operations.
-</p>
-
-<p>
-I have developed practical exposure to accounting platforms and ERP tools
-including <strong>Tally Prime, Tally ERP, Zoho Books, QuickBooks, Peachtree,
-SAP FICO and Microsoft Excel</strong>.
-</p>
-
-<p>
-My objective through this website is to build a professional knowledge and
-career portfolio where I can document my experience, share useful accounting
-and finance articles, showcase certifications and achievements, and connect
-with professionals, businesses and future opportunities.
-</p>
-
-
-<div class="about-box">
-
-<h3>Professional Focus</h3>
-
-<ul>
-
-<li>Financial Accounting & Reporting</li>
-
-<li>Accounts Payable & Receivable</li>
-
-<li>Bank & Ledger Reconciliation</li>
-
-<li>Cash Flow & Expense Monitoring</li>
-
-<li>VAT & Finance Compliance Support</li>
-
-<li>ERP & Accounting Software</li>
-
-<li>Excel-Based Financial Reporting</li>
-
-<li>Business Finance Operations</li>
-
-</ul>
-
-</div>
-
-</div>
-
-
-<!-- RIGHT SIDE PHOTO -->
-
-<div class="about-photo">
-
-<img src="photo.png" alt="Salmanul Faris">
-
-</div>
-
-
-</div>
-
-</div>
-
+<section id="experience" class="alt">
+  <div class="wrap">
+    <div class="center"><span class="tag">Experience</span><h2>Professional <span>Experience</span></h2>
+    <p class="sub">Practical accounting and finance experience across multiple industries and business environments.</p></div>
+    <div class="timeline">
+      <div class="job rv"><div class="card">
+        <h3>Senior Accountant & Finance Executive</h3>
+        <div class="where">Werner Generators LLC • Exigen LLC • Radiant Energy | UAE</div>
+        <span class="badge">Current Role</span>
+        <p style="margin-bottom:10px">Handling accounting and finance activities across multiple business operations involving manufacturing, trading and rental services.</p>
+        <ul><li>General accounting and ledger management</li><li>Bank reconciliation and bank ledger monitoring</li><li>Accounts payable and supplier management</li><li>Accounts receivable and customer ageing follow-up</li><li>Sales and purchase accounting</li><li>Expense and petty cash monitoring</li><li>Cash flow and fund flow monitoring</li><li>Financial reporting and management information</li><li>VAT-related accounting and documentation support</li><li>SOA preparation and follow-up</li><li>Purchase, LPO and quotation-related finance coordination</li><li>Excel-based daily financial reporting</li></ul>
+      </div></div>
+      <div class="job rv"><div class="card">
+        <h3>Senior Accountant</h3><div class="where">Fusion Adhesives | UAE</div><span class="badge">Chemical Manufacturing Environment</span>
+        <p style="margin-bottom:10px">Worked in a chemical manufacturing environment with responsibility for core accounting and finance operations.</p>
+        <ul><li>Accounting and financial transaction management</li><li>Supplier and customer accounts</li><li>Bank reconciliation</li><li>Accounts payable and receivable</li><li>Financial reporting support</li><li>Expense monitoring</li><li>VAT-related accounting support</li><li>Daily finance operations</li></ul>
+      </div></div>
+      <div class="job rv"><div class="card">
+        <h3>Accountant & Business Operations Support</h3><div class="where">Vanguard Doors and Ironmongeries LLP | Kerala, India</div><span class="badge">Manufacturing Environment</span>
+        <p style="margin-bottom:10px">Started my professional accounting journey in a manufacturing company specializing in fire-rated steel doors and windows.</p>
+        <ul><li>Accounting and financial records</li><li>Online sales coordination</li><li>Business operations support</li><li>Customer and supplier coordination</li><li>Transaction recording</li><li>General finance administration</li></ul>
+      </div></div>
+    </div>
+  </div>
 </section>
 
-
-
-<!-- =========================
-     EXPERIENCE
-========================= -->
-
-<section id="experience" class="experience">
-
-<div class="container">
-
-<div class="section-title">
-
-<h2>Professional Experience</h2>
-<span></span>
-
-<p>
-Practical accounting and finance experience across multiple industries
-and business environments.
-</p>
-
-</div>
-
-
-<div class="timeline">
-
-
-<div class="experience-card">
-
-<h3>
-Senior Accountant & Finance Executive
-</h3>
-
-<div class="company">
-Werner Generators LLC • Exigen LLC • Radiant Energy | UAE
-</div>
-
-<div class="duration">
-Current Role
-</div>
-
-<p>
-Handling accounting and finance activities across multiple business
-operations involving manufacturing, trading and rental services.
-</p>
-
-<ul>
-
-<li>General accounting and ledger management</li>
-<li>Bank reconciliation and bank ledger monitoring</li>
-<li>Accounts payable and supplier management</li>
-<li>Accounts receivable and customer ageing follow-up</li>
-<li>Sales and purchase accounting</li>
-<li>Expense and petty cash monitoring</li>
-<li>Cash flow and fund flow monitoring</li>
-<li>Financial reporting and management information</li>
-<li>VAT-related accounting and documentation support</li>
-<li>SOA preparation and follow-up</li>
-<li>Purchase, LPO and quotation-related finance coordination</li>
-<li>Excel-based daily financial reporting</li>
-
-</ul>
-
-</div>
-
-
-
-<div class="experience-card">
-
-<h3>
-Senior Accountant
-</h3>
-
-<div class="company">
-Fusion Adhesives | UAE
-</div>
-
-<div class="duration">
-Chemical Manufacturing Environment
-</div>
-
-<p>
-Worked in a chemical manufacturing environment with responsibility for
-core accounting and finance operations.
-</p>
-
-<ul>
-
-<li>Accounting and financial transaction management</li>
-<li>Supplier and customer accounts</li>
-<li>Bank reconciliation</li>
-<li>Accounts payable and receivable</li>
-<li>Financial reporting support</li>
-<li>Expense monitoring</li>
-<li>VAT-related accounting support</li>
-<li>Daily finance operations</li>
-
-</ul>
-
-</div>
-
-
-
-<div class="experience-card">
-
-<h3>
-Accountant & Business Operations Support
-</h3>
-
-<div class="company">
-Vanguard Doors and Ironmongeries LLP | Kerala, India
-</div>
-
-<div class="duration">
-Manufacturing Environment
-</div>
-
-<p>
-Started my professional accounting journey in a manufacturing company
-specializing in fire-rated steel doors and windows.
-</p>
-
-<ul>
-
-<li>Accounting and financial records</li>
-<li>Online sales coordination</li>
-<li>Business operations support</li>
-<li>Customer and supplier coordination</li>
-<li>Transaction recording</li>
-<li>General finance administration</li>
-
-</ul>
-
-</div>
-
-
-</div>
-
-</div>
-
+<section id="skills">
+  <div class="wrap">
+    <div class="center"><span class="tag">Skills</span><h2>Accounting & Finance <span>Skills</span></h2>
+    <p class="sub">Core technical and operational areas developed through practical experience.</p></div>
+    <div class="grid g3">
+      <div class="card tilt"><h3>Accounting</h3><ul class="skill-list"><li>Bookkeeping</li><li>General Ledger</li><li>Financial Reporting</li><li>Journal Entries</li><li>Bank Reconciliation</li><li>Accounts Payable</li><li>Accounts Receivable</li></ul></div>
+      <div class="card tilt"><h3>Financial Operations</h3><ul class="skill-list"><li>Cash Flow Monitoring</li><li>Fund Flow Tracking</li><li>Expense Control</li><li>Ageing Analysis</li><li>Supplier Follow-up</li><li>Customer Follow-up</li><li>SOA Preparation</li></ul></div>
+      <div class="card tilt"><h3>Compliance & Support</h3><ul class="skill-list"><li>UAE VAT Support</li><li>Audit Support</li><li>Financial Documentation</li><li>Transaction Verification</li><li>Record Management</li><li>Management Reporting</li><li>Finance Process Support</li></ul></div>
+    </div>
+    <div class="center" style="margin-top:60px"><h2>Accounting Software & <span>ERP</span></h2>
+    <p class="sub">Practical exposure to multiple accounting and financial management platforms.</p></div>
+    <div class="grid g4 sw">
+      <div class="card tilt"><h3>Tally Prime</h3><p>Advanced Practical Experience</p></div>
+      <div class="card tilt"><h3>Tally ERP</h3><p>Advanced Practical Experience</p></div>
+      <div class="card tilt"><h3>Zoho Books</h3><p>Practical Experience</p></div>
+      <div class="card tilt"><h3>QuickBooks</h3><p>Accounting Experience</p></div>
+      <div class="card tilt"><h3>Peachtree</h3><p>Accounting Experience</p></div>
+      <div class="card tilt"><h3>SAP FICO</h3><p>Certification & Knowledge</p></div>
+      <div class="card tilt"><h3>Microsoft Excel</h3><p>Financial Reporting & Analysis</p></div>
+      <div class="card tilt"><h3>ERP Systems</h3><p>Multi-System Exposure</p></div>
+    </div>
+  </div>
 </section>
 
-
-
-<!-- =========================
-     SKILLS
-========================= -->
-
-<section id="skills" class="skills">
-
-<div class="container">
-
-<div class="section-title">
-
-<h2>Accounting & Finance Skills</h2>
-<span></span>
-
-<p>
-Core technical and operational areas developed through practical experience.
-</p>
-
-</div>
-
-
-<div class="skill-grid">
-
-
-<div class="skill-card">
-
-<h3>Accounting</h3>
-
-<ul>
-<li>Bookkeeping</li>
-<li>General Ledger</li>
-<li>Financial Reporting</li>
-<li>Journal Entries</li>
-<li>Bank Reconciliation</li>
-<li>Accounts Payable</li>
-<li>Accounts Receivable</li>
-</ul>
-
-</div>
-
-
-<div class="skill-card">
-
-<h3>Financial Operations</h3>
-
-<ul>
-<li>Cash Flow Monitoring</li>
-<li>Fund Flow Tracking</li>
-<li>Expense Control</li>
-<li>Ageing Analysis</li>
-<li>Supplier Follow-up</li>
-<li>Customer Follow-up</li>
-<li>SOA Preparation</li>
-</ul>
-
-</div>
-
-
-<div class="skill-card">
-
-<h3>Compliance & Support</h3>
-
-<ul>
-<li>UAE VAT Support</li>
-<li>Audit Support</li>
-<li>Financial Documentation</li>
-<li>Transaction Verification</li>
-<li>Record Management</li>
-<li>Management Reporting</li>
-<li>Finance Process Support</li>
-</ul>
-
-</div>
-
-
-</div>
-
-</div>
-
+<section id="education" class="alt">
+  <div class="wrap">
+    <div class="center"><span class="tag">Education</span><h2><span>Education</span></h2></div>
+    <div class="grid g2">
+      <div class="card tilt"><h3>Master of Commerce (M.Com)</h3><p style="color:var(--gold2)">2023 – 2025</p><p>SGVU University</p></div>
+      <div class="card tilt"><h3>Bachelor of Commerce – Finance</h3><p style="color:var(--gold2)">2018 – 2021</p><p>Calicut University</p></div>
+    </div>
+    <div class="center" style="margin-top:60px"><h2>Certifications & Professional <span>Learning</span></h2>
+    <p class="sub">Continuous learning in accounting, taxation, ERP systems and finance.</p></div>
+    <div class="grid g3">
+      <div class="card tilt"><h3>International Higher Diploma</h3><p>International Higher Diploma in Computerised Accounting and Finance.</p></div>
+      <div class="card tilt"><h3>Gulf VAT Training</h3><p>Professional training focused on Gulf VAT concepts, documentation and accounting-related VAT awareness.</p></div>
+      <div class="card tilt"><h3>SAP FICO Certification</h3><p>Certification and professional learning in SAP Financial Accounting and Controlling fundamentals.</p></div>
+      <div class="card tilt"><h3>Microsoft Excel for Finance</h3><p>Practical financial reporting, reconciliation, data management and Excel-based analysis.</p></div>
+      <div class="card tilt"><h3>Accounting Software Learning</h3><p>Continuous learning and practical exposure to Tally, Zoho Books, QuickBooks and Peachtree.</p></div>
+      <div class="card tilt"><h3>Professional Development</h3><p>Ongoing development through online accounting, finance, ERP and business learning programs.</p></div>
+    </div>
+  </div>
 </section>
 
-
-
-<!-- =========================
-     SOFTWARE
-========================= -->
-
-<section class="software">
-
-<div class="container">
-
-<div class="section-title">
-
-<h2>Accounting Software & ERP</h2>
-<span></span>
-
-<p>
-Practical exposure to multiple accounting and financial management platforms.
-</p>
-
-</div>
-
-
-<div class="software-grid">
-
-
-<div class="software-card">
-<h3>Tally Prime</h3>
-<p>Advanced Practical Experience</p>
-</div>
-
-
-<div class="software-card">
-<h3>Tally ERP</h3>
-<p>Advanced Practical Experience</p>
-</div>
-
-
-<div class="software-card">
-<h3>Zoho Books</h3>
-<p>Practical Experience</p>
-</div>
-
-
-<div class="software-card">
-<h3>QuickBooks</h3>
-<p>Accounting Experience</p>
-</div>
-
-
-<div class="software-card">
-<h3>Peachtree</h3>
-<p>Accounting Experience</p>
-</div>
-
-
-<div class="software-card">
-<h3>SAP FICO</h3>
-<p>Certification & Knowledge</p>
-</div>
-
-
-<div class="software-card">
-<h3>Microsoft Excel</h3>
-<p>Financial Reporting & Analysis</p>
-</div>
-
-
-<div class="software-card">
-<h3>ERP Systems</h3>
-<p>Multi-System Exposure</p>
-</div>
-
-
-</div>
-
-</div>
-
+<section id="awards">
+  <div class="wrap">
+    <div class="center"><span class="tag">Awards</span><h2>Awards & <span>Recognition</span></h2>
+    <p class="sub">Professional achievements and recognition collected throughout my career.</p></div>
+    <div class="card award rv">
+      <img src="WhatsApp%20Image%202026-08-10%20at%2010.57.00%20PM.jpeg" alt="Best Performer Award">
+      <div><span class="badge">🏆 Recognition</span><h3 style="font-size:1.5rem">Best Performer</h3><p>Accounts Department</p>
+      <p style="margin:10px 0">Recognized for performance, dedication, accuracy and contribution to accounting and financial operations.</p>
+      <p><strong style="color:var(--text)">Vanguard Doors and Ironmongeries LLP</strong> · Kerala, India</p></div>
+    </div>
+  </div>
 </section>
 
-
-
-<!-- =========================
-     EDUCATION
-========================= -->
-
-<section id="education" class="education">
-
-<div class="container">
-
-<div class="section-title">
-
-<h2>Education</h2>
-<span></span>
-
-</div>
-
-
-<div class="education-grid">
-
-
-<div class="edu-card">
-
-<h3>Master of Commerce (M.Com)</h3>
-
-<div class="year">
-2023 – 2025
-</div>
-
-<p>
-SGVU University
-</p>
-
-</div>
-
-
-<div class="edu-card">
-
-<h3>Bachelor of Commerce – Finance</h3>
-
-<div class="year">
-2018 – 2021
-</div>
-
-<p>
-Calicut University
-</p>
-
-</div>
-
-
-</div>
-
-</div>
-
+<section class="alt" id="services">
+  <div class="wrap">
+    <div class="center"><span class="tag">Services</span><h2>Professional <span>Services</span></h2>
+    <p class="sub">Areas where my accounting and finance knowledge can support businesses and professionals.</p></div>
+    <div class="grid g3">
+      <div class="card tilt"><div class="ico">📊</div><h3>Accounting Support</h3><p>Bookkeeping, ledger maintenance, transaction recording and financial record management.</p></div>
+      <div class="card tilt"><div class="ico">💰</div><h3>Finance Reporting</h3><p>Financial reports, reconciliation, ageing analysis and management information.</p></div>
+      <div class="card tilt"><div class="ico">🧾</div><h3>VAT Support</h3><p>Accounting documentation and finance support related to UAE VAT processes.</p></div>
+      <div class="card tilt"><div class="ico">💻</div><h3>Excel Reports</h3><p>Excel-based financial reports, trackers, reconciliations and management schedules.</p></div>
+      <div class="card tilt"><div class="ico">⚙️</div><h3>Accounting Software</h3><p>Practical support and knowledge across Tally, Zoho Books, QuickBooks, Peachtree and ERP environments.</p></div>
+      <div class="card tilt"><div class="ico">📈</div><h3>Business Finance Support</h3><p>Practical finance support focused on financial control, reporting and business operations.</p></div>
+    </div>
+  </div>
 </section>
 
-
-
-<!-- =========================
-     CERTIFICATIONS
-========================= -->
-
-<section class="certifications">
-
-<div class="container">
-
-<div class="section-title">
-
-<h2>Certifications & Professional Learning</h2>
-<span></span>
-
-<p>
-Continuous learning in accounting, taxation, ERP systems and finance.
-</p>
-
-</div>
-
-
-<div class="cert-grid">
-
-
-<div class="cert-card">
-
-<h3>International Higher Diploma</h3>
-
-<p>
-International Higher Diploma in Computerised Accounting and Finance.
-</p>
-
-</div>
-
-
-<div class="cert-card">
-
-<h3>Gulf VAT Training</h3>
-
-<p>
-Professional training focused on Gulf VAT concepts, documentation and
-accounting-related VAT awareness.
-</p>
-
-</div>
-
-
-<div class="cert-card">
-
-<h3>SAP FICO Certification</h3>
-
-<p>
-Certification and professional learning in SAP Financial Accounting and
-Controlling fundamentals.
-</p>
-
-</div>
-
-
-<div class="cert-card">
-
-<h3>Microsoft Excel for Finance</h3>
-
-<p>
-Practical financial reporting, reconciliation, data management and
-Excel-based analysis.
-</p>
-
-</div>
-
-
-<div class="cert-card">
-
-<h3>Accounting Software Learning</h3>
-
-<p>
-Continuous learning and practical exposure to Tally, Zoho Books,
-QuickBooks and Peachtree.
-</p>
-
-</div>
-
-
-<div class="cert-card">
-
-<h3>Professional Development</h3>
-
-<p>
-Ongoing development through online accounting, finance, ERP and business
-learning programs.
-</p>
-
-</div>
-
-
-</div>
-
-</div>
-
+<section id="tools">
+  <div class="wrap">
+    <div class="center"><span class="tag">Interactive · New</span><h2>UAE Finance <span>Quick Tools</span></h2>
+    <p class="sub">Try these simple calculators for everyday UAE numbers.</p></div>
+    <div class="grid g2">
+      <div class="card tool"><h3>🧾 VAT Calculator (5%)</h3>
+        <label>Amount (AED)</label><input type="number" id="vatAmt" placeholder="e.g. 1000" min="0" step="any">
+        <label>Mode</label><select id="vatMode"><option value="add">Add VAT (amount excludes VAT)</option><option value="rem">Remove VAT (amount includes VAT)</option></select>
+        <div class="result" id="vatOut">Enter an amount to see the result.</div>
+        <p class="note">UAE standard VAT rate is 5%. Zero-rated and exempt supplies are not covered.</p></div>
+      <div class="card tool"><h3>🏢 Corporate Tax Estimator (9%)</h3>
+        <label>Taxable income for the year (AED)</label><input type="number" id="ctAmt" placeholder="e.g. 800000" min="0" step="any">
+        <div class="result" id="ctOut">Enter taxable income to see the estimate.</div>
+        <p class="note">Simple estimate: 0% up to AED 375,000 and 9% above. Special regimes and exemptions are not included. Not tax advice.</p></div>
+    </div>
+  </div>
 </section>
 
-
-
-<!-- =========================
-     AWARDS
-========================= -->
-
-<section id="awards" class="awards">
-
-<div class="container">
-
-<div class="section-title">
-
-<h2>Awards & Recognition</h2>
-<span></span>
-
-<p>
-Professional achievements and recognition collected throughout my career.
-</p>
-
-</div>
-
-
-<div class="award-grid">
-
-
-<div class="award-card">
-
-<div class="award-image">
-
-<img
-src="WhatsApp Image 2026-08-10 at 10.57.00 PM.jpeg"
-alt="Best Performer Award">
-</div>
-
-<div class="award-content">
-
-<span class="badge">🏆 Recognition</span>
-
-<h3>Best Performer</h3>
-
-<p>
-Accounts Department
-</p>
-
-<br>
-
-<p>
-Recognized for performance, dedication, accuracy and contribution to
-accounting and financial operations.
-</p>
-
-<br>
-
-<p>
-<strong>Vanguard Doors and Ironmongeries LLP</strong><br>
-Kerala, India
-</p>
-
-</div>
-
-</div>
-
-
-</div>
-
-</div>
-
+<section id="news" class="alt">
+  <div class="wrap">
+    <div class="center"><span class="tag">Stay updated · New</span><h2>UAE & Finance <span>News</span></h2>
+    <p class="sub">Latest headlines on UAE tax, VAT and the economy, plus the official sources I follow.</p></div>
+    <div class="grid g2">
+      <div><div id="newsStatus">Loading latest headlines…</div><div id="newsList"></div></div>
+      <div class="official"><h3 style="margin-bottom:12px">Official sources</h3>
+        <a class="news-item" href="https://tax.gov.ae" target="_blank" rel="noopener"><div>Federal Tax Authority (FTA)</div><span>↗</span></a>
+        <a class="news-item" href="https://mof.gov.ae" target="_blank" rel="noopener"><div>Ministry of Finance, UAE</div><span>↗</span></a>
+        <a class="news-item" href="https://www.centralbank.ae" target="_blank" rel="noopener"><div>Central Bank of the UAE</div><span>↗</span></a>
+        <a class="news-item" href="https://www.dfm.ae" target="_blank" rel="noopener"><div>Dubai Financial Market</div><span>↗</span></a>
+        <a class="news-item" href="https://www.adx.ae" target="_blank" rel="noopener"><div>Abu Dhabi Securities Exchange</div><span>↗</span></a>
+      </div>
+    </div>
+  </div>
 </section>
 
-
-
-<!-- =========================
-     SERVICES
-========================= -->
-
-<section class="services">
-
-<div class="container">
-
-<div class="section-title">
-
-<h2>Professional Services</h2>
-<span></span>
-
-<p>
-Areas where my accounting and finance knowledge can support businesses
-and professionals.
-</p>
-
-</div>
-
-
-<div class="service-grid">
-
-
-<div class="service-card">
-
-<div class="service-icon">📊</div>
-
-<h3>Accounting Support</h3>
-
-<p>
-Bookkeeping, ledger maintenance, transaction recording and financial
-record management.
-</p>
-
-</div>
-
-
-<div class="service-card">
-
-<div class="service-icon">💰</div>
-
-<h3>Finance Reporting</h3>
-
-<p>
-Financial reports, reconciliation, ageing analysis and management
-information.
-</p>
-
-</div>
-
-
-<div class="service-card">
-
-<div class="service-icon">🧾</div>
-
-<h3>VAT Support</h3>
-
-<p>
-Accounting documentation and finance support related to UAE VAT
-processes.
-</p>
-
-</div>
-
-
-<div class="service-card">
-
-<div class="service-icon">💻</div>
-
-<h3>Excel Reports</h3>
-
-<p>
-Excel-based financial reports, trackers, reconciliations and
-management schedules.
-</p>
-
-</div>
-
-
-<div class="service-card">
-
-<div class="service-icon">⚙️</div>
-
-<h3>Accounting Software</h3>
-
-<p>
-Practical support and knowledge across Tally, Zoho Books, QuickBooks,
-Peachtree and ERP environments.
-</p>
-
-</div>
-
-
-<div class="service-card">
-
-<div class="service-icon">📈</div>
-
-<h3>Business Finance Support</h3>
-
-<p>
-Practical finance support focused on financial control, reporting and
-business operations.
-</p>
-
-</div>
-
-
-</div>
-
-</div>
-
+<section id="blog">
+  <div class="wrap">
+    <div class="center"><span class="tag">Blog</span><h2>Articles & Professional <span>Insights</span></h2>
+    <p class="sub">Practical accounting, finance, VAT and career-related knowledge shared through my professional journey.</p></div>
+    <div class="grid g3">
+      <div class="card tilt"><small style="color:var(--teal)">Accounting</small><h3>Importance of Proper Bookkeeping</h3><p>Why accurate bookkeeping matters for business growth, financial control, cash flow and better decision-making.</p><p style="margin-top:10px"><a href="blog-bookkeeping.html" style="color:var(--gold)">Read Article →</a></p></div>
+      <div class="card tilt"><small style="color:var(--teal)">UAE VAT</small><h3>UAE VAT Awareness</h3><p>An introduction to VAT documentation, accounting records and practical awareness for UAE businesses.</p><p style="margin-top:10px"><a href="blog-uae-vat.html" style="color:var(--gold)">Read Article →</a></p></div>
+      <div class="card tilt"><small style="color:var(--teal)">Career</small><h3>My Accounting Journey in UAE</h3><p>A professional journey from India to the UAE, practical lessons, career development and finance experience.</p><p style="margin-top:10px"><a href="blog-journey.html" style="color:var(--gold)">Read Article →</a></p></div>
+    </div>
+  </div>
 </section>
 
-
-
-<!-- =========================
-     BLOG
-========================= -->
-
-<section id="blog" class="blog">
-
-<div class="container">
-
-<div class="section-title">
-
-<h2>Articles & Professional Insights</h2>
-<span></span>
-
-<p>
-Practical accounting, finance, VAT and career-related knowledge shared
-through my professional journey.
-</p>
-
-</div>
-
-
-<div class="blog-grid">
-
-
-<div class="blog-card">
-
-<div class="blog-tag">
-Accounting
-</div>
-
-<h3>
-Importance of Proper Bookkeeping
-</h3>
-
-<p>
-Why accurate bookkeeping matters for business growth, financial control,
-cash flow and better decision-making.
-</p>
-
-<a class="read-more" href="blog-bookkeeping.html">
-Read Article →
-</a>
-
-</div>
-
-
-
-<div class="blog-card">
-
-<div class="blog-tag">
-UAE VAT
-</div>
-
-<h3>
-UAE VAT Awareness
-</h3>
-
-<p>
-An introduction to VAT documentation, accounting records and practical
-awareness for UAE businesses.
-</p>
-
-<a class="read-more" href="blog-uae-vat.html">
-Read Article →
-</a>
-
-</div>
-
-
-
-<div class="blog-card">
-
-<div class="blog-tag">
-Career
-</div>
-
-<h3>
-My Accounting Journey in UAE
-</h3>
-
-<p>
-A professional journey from India to the UAE, practical lessons,
-career development and finance experience.
-</p>
-
-<a class="read-more" href="blog-journey.html">
-Read Article →
-</a>
-
-</div>
-
-
-</div>
-
-</div>
-
+<section class="alt" id="gallery">
+  <div class="wrap">
+    <div class="center"><span class="tag">Gallery</span><h2>Professional <span>Gallery</span></h2>
+    <p class="sub">A growing collection of professional photographs, achievements, certifications and work-related moments.</p></div>
+    <div class="gal">
+      <img src="profile.png" alt="Salmanul Faris Professional Profile">
+      <img src="photo.png" alt="Salmanul Faris">
+      <img src="WhatsApp%20Image%202026-08-10%20at%2010.57.00%20PM.jpeg" alt="Professional Award">
+    </div>
+  </div>
 </section>
-
-
-
-<!-- =========================
-     GALLERY
-========================= -->
-
-<section class="gallery">
-
-<div class="container">
-
-<div class="section-title">
-
-<h2>Professional Gallery</h2>
-<span></span>
-
-<p>
-A growing collection of professional photographs, achievements,
-certifications and work-related moments.
-</p>
-
-</div>
-
-
-<div class="gallery-grid">
-
-
-<div class="gallery-item">
-
-<img src="profile.png" alt="Salmanul Faris Professional Profile">
-
-</div>
-
-
-<div class="gallery-item">
-
-<img src="photo.png" alt="Salmanul Faris">
-
-</div>
-
-
-<div class="gallery-item">
-
-<img
-src="WhatsApp Image 2026-08-10 at 10.57.00 PM.jpeg"
-alt="Professional Award">
-</div>
-
-
-</div>
-
-</div>
-
-</section>
-
-
-
-<!-- =========================
-     CONTACT
-========================= -->
 
 <section id="contact" class="contact">
-
-<div class="container">
-
-<div class="section-title">
-
-<h2>Let's Connect</h2>
-<span></span>
-
-<p>
-Open to professional networking, accounting discussions, career
-opportunities and business collaborations.
-</p>
-
-</div>
-
-
-<div class="contact-box">
-
-<p>
-If you would like to connect with me regarding accounting, finance,
-professional opportunities or collaboration, feel free to contact me.
-</p>
-
-<br>
-
-<p>
-<strong>📧 Email:</strong>
-mailforsfaris@gmail.com
-</p>
-
-<p>
-<strong>📱 WhatsApp:</strong>
-+971 56 910 4305
-</p>
-
-<div class="contact-links">
-
-<a class="btn btn-gold"
-href="mailto:mailforsfaris@gmail.com">
-Send Email
-</a>
-
-<a class="btn btn-outline"
-style="background:#071d35;"
-href="https://www.linkedin.com/in/salmanulfaris786"
-target="_blank">
-LinkedIn Profile
-</a>
-
-</div>
-
-</div>
-
-</div>
-
+  <div class="wrap center">
+    <span class="tag">Contact</span><h2>Let's <span>Connect</span></h2>
+    <p class="sub">Open to professional networking, accounting discussions, career opportunities and business collaborations.</p>
+    <div class="card contact-card">
+      <p>If you would like to connect with me regarding accounting, finance, professional opportunities or collaboration, feel free to contact me.</p>
+      <p><strong>📧 Email:</strong> mailforsfaris@gmail.com</p>
+      <p><strong>📱 WhatsApp:</strong> +971 56 910 4305</p>
+      <div class="btns" style="margin-top:16px;justify-content:flex-start">
+        <a class="btn primary" href="mailto:mailforsfaris@gmail.com">Send Email</a>
+        <a class="btn ghost" href="https://www.linkedin.com/in/salmanulfaris786" target="_blank" rel="noopener">LinkedIn Profile</a>
+      </div>
+    </div>
+  </div>
 </section>
 
+<a class="wa" href="https://wa.me/971569104305" target="_blank" rel="noopener">💬 WhatsApp</a>
+<footer><div class="wrap"><b>Salman Finance</b>Salmanul Faris | Senior Accountant | Finance Professional | Accounting & ERP Specialist<br>© 2026 Salman Finance. All Rights Reserved.</div></footer>
 
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+document.getElementById('burger').onclick=function(){document.getElementById('menu').classList.toggle('open')};
+document.querySelectorAll('#menu a').forEach(function(a){a.onclick=function(){document.getElementById('menu').classList.remove('open')}});
 
-<!-- =========================
-     WHATSAPP
-========================= -->
+(function(){var words=["Accounting & Reconciliation","UAE VAT Support","ERP & Financial Reporting","Excel-Based Management Reports"];
+var el=document.getElementById('typed'),w=0,c=0,del=false;
+function tick(){var t=words[w];el.textContent=t.slice(0,c)+"▍";
+if(!del&&c<t.length){c++;setTimeout(tick,70)}else if(!del){del=true;setTimeout(tick,1400)}else if(c>0){c--;setTimeout(tick,35)}else{del=false;w=(w+1)%words.length;setTimeout(tick,250)}}
+tick()})();
 
-<a
-class="whatsapp"
-href="https://wa.me/971569104305"
-target="_blank">
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;e.target.classList.add('in');e.target.querySelectorAll('[data-n]').forEach(count);io.unobserve(e.target)})},{threshold:.15});
+document.querySelectorAll('.rv').forEach(function(n){io.observe(n)});
+function count(el){var n=+el.dataset.n,s=el.dataset.s||'',i=0;var t=setInterval(function(){i++;el.textContent=i+s;if(i>=n)clearInterval(t)},180)}
 
-💬 WhatsApp
+if(!window.matchMedia('(pointer:coarse)').matches){
+document.querySelectorAll('.tilt').forEach(function(card){
+card.addEventListener('mousemove',function(e){var r=card.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;card.style.transform='perspective(800px) rotateY('+(x*12)+'deg) rotateX('+(-y*12)+'deg) translateY(-4px)'});
+card.addEventListener('mouseleave',function(){card.style.transform=''})});
+var hp=document.getElementById('heroPhoto');
+document.getElementById('hero').addEventListener('mousemove',function(e){var x=e.clientX/innerWidth-.5,y=e.clientY/innerHeight-.5;hp.style.transform='rotateY('+(x*16)+'deg) rotateX('+(-y*16)+'deg)'});}
 
-</a>
+function fmt(n){return n.toLocaleString('en-AE',{minimumFractionDigits:2,maximumFractionDigits:2})}
+function vat(){var a=parseFloat(document.getElementById('vatAmt').value),m=document.getElementById('vatMode').value,o=document.getElementById('vatOut');
+if(isNaN(a)||a<0){o.textContent='Enter an amount to see the result.';return}
+if(m==='add'){var v=a*.05;o.innerHTML='Net: AED '+fmt(a)+'<br>VAT (5%): <b>AED '+fmt(v)+'</b><br>Total: <b>AED '+fmt(a+v)+'</b>'}
+else{var net=a/1.05;o.innerHTML='Total: AED '+fmt(a)+'<br>VAT (5%): <b>AED '+fmt(a-net)+'</b><br>Net: <b>AED '+fmt(net)+'</b>'}}
+function ct(){var a=parseFloat(document.getElementById('ctAmt').value),o=document.getElementById('ctOut');
+if(isNaN(a)||a<0){o.textContent='Enter taxable income to see the estimate.';return}
+var tax=a>375000?(a-375000)*.09:0;
+o.innerHTML='Taxable above AED 375,000: AED '+fmt(Math.max(0,a-375000))+'<br>Estimated tax (9%): <b>AED '+fmt(tax)+'</b><br>Net after tax: <b>AED '+fmt(a-tax)+'</b>'}
+document.getElementById('vatAmt').oninput=vat;document.getElementById('vatMode').onchange=vat;document.getElementById('ctAmt').oninput=ct;
 
+(function(){var st=document.getElementById('newsStatus'),list=document.getElementById('newsList');
+var feed='https://news.google.com/rss/search?q=UAE+VAT+OR+%22corporate+tax%22+OR+%22UAE+economy%22&hl=en-AE&gl=AE&ceid=AE:en';
+fetch('https://api.rss2json.com/v1/api.json?rss_url='+encodeURIComponent(feed)).then(function(r){return r.json()}).then(function(d){
+if(!d.items||!d.items.length)throw 0;st.textContent='Latest headlines (opens the original publisher)';
+d.items.slice(0,6).forEach(function(it){var a=document.createElement('a');a.className='news-item';a.href=it.link;a.target='_blank';a.rel='noopener';
+var s=document.createElement('small');s.textContent=new Date(it.pubDate.replace(' ','T')+'Z').toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'});
+var t=document.createElement('div');t.textContent=it.title;a.appendChild(s);a.appendChild(t);list.appendChild(a)})
+}).catch(function(){st.textContent='Live headlines are unavailable right now. Please use the official sources on the right.'})})();
 
-
-<!-- =========================
-     FOOTER
-========================= -->
-
-<footer>
-
-<div class="footer-logo">
-Salman <span>Finance</span>
-</div>
-
-<p>
-Salmanul Faris | Senior Accountant | Finance Professional |
-Accounting & ERP Specialist
-</p>
-
-<p>
-© 2026 Salman Finance. All Rights Reserved.
-</p>
-
-</footer>
-
-
+(function(){var canvas=document.getElementById('c3d');
+if(!window.THREE||window.matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+var renderer=new THREE.WebGLRenderer({canvas:canvas,alpha:true,antialias:true});renderer.setPixelRatio(Math.min(window.devicePixelRatio,2));
+var scene=new THREE.Scene(),cam=new THREE.PerspectiveCamera(45,1,.1,100);cam.position.set(0,1.2,12);
+scene.add(new THREE.AmbientLight(0xffffff,.6));var d=new THREE.DirectionalLight(0xffffff,.9);d.position.set(5,8,6);scene.add(d);
+var p=new THREE.PointLight(0xd4af37,1.4,30);p.position.set(-5,2,5);scene.add(p);
+var group=new THREE.Group();scene.add(group);
+var hs=[.8,1.2,1.0,1.7,1.4,2.2,1.9,2.8],bars=[];
+hs.forEach(function(h,i){var m=new THREE.Mesh(new THREE.BoxGeometry(.5,h,.5),new THREE.MeshStandardMaterial({color:i>4?0xd4af37:0x2f6bd6,metalness:.5,roughness:.3}));
+m.userData.h=h;m.position.set((i-3.5)*.75,-3.6+h/2,-1.5);m.scale.y=.01;bars.push(m);group.add(m)});
+var ring=new THREE.Mesh(new THREE.TorusGeometry(3.9,.05,16,140),new THREE.MeshStandardMaterial({color:0xd4af37,emissive:0xd4af37,emissiveIntensity:.5}));
+ring.rotation.x=Math.PI/2.3;group.add(ring);
+var ring2=new THREE.Mesh(new THREE.TorusGeometry(3.3,.03,16,140),new THREE.MeshStandardMaterial({color:0x38e0c4,emissive:0x38e0c4,emissiveIntensity:.5}));
+ring2.rotation.x=Math.PI/1.9;ring2.rotation.y=.5;group.add(ring2);
+var coins=[];for(var i=0;i<8;i++){var c=new THREE.Mesh(new THREE.CylinderGeometry(.3,.3,.07,32),new THREE.MeshStandardMaterial({color:0xf0d27a,metalness:.9,roughness:.2}));
+c.userData={a:i/8*Math.PI*2,r:3.9,s:.4+Math.random()*.3};coins.push(c);group.add(c)}
+var mx=0,my=0;addEventListener('mousemove',function(e){mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5});
+function size(){var w=canvas.clientWidth,h=canvas.clientHeight;renderer.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix()}
+size();addEventListener('resize',size);var t0=performance.now();
+function loop(now){var t=(now-t0)/1000;
+bars.forEach(function(b,i){var k=Math.min(1,Math.max(0,(t-i*.15)/1.2));b.scale.y=.01+k*.99;b.position.y=-3.6+(b.userData.h*b.scale.y)/2});
+coins.forEach(function(c){c.userData.a+=.006*c.userData.s;var a=c.userData.a,r=c.userData.r;c.position.set(Math.cos(a)*r,Math.sin(a)*r*Math.cos(Math.PI/2.3)*-1,Math.sin(a)*r*Math.sin(Math.PI/2.3));c.rotation.x=t*1.3;c.rotation.z=t*.7});
+group.rotation.y+=(mx*.9+Math.sin(t*.3)*.25-group.rotation.y)*.04;group.rotation.x+=(my*.3-group.rotation.x)*.04;
+ring2.rotation.z=t*.25;renderer.render(scene,cam);requestAnimationFrame(loop)}
+requestAnimationFrame(loop)})();
+</script>
 </body>
 </html>
+nonnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn
