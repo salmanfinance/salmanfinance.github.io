@@ -279,7 +279,7 @@ footer b{color:var(--text);display:block;font-size:1.05rem}
 <section id="news" class="alt">
   <div class="wrap">
     <div class="center"><span class="tag">Stay updated · New</span><h2>UAE & Finance <span>News</span></h2>
-    <p class="sub">Latest headlines on UAE tax, VAT and the economy, plus the official sources I follow.</p></div>
+    <p class="sub">Finance and accounting updates for UAE professionals: VAT, corporate tax, e-invoicing and regulations, plus the official sources I follow.</p></div>
     <div class="grid g2">
       <div><div id="newsStatus">Loading latest headlines…</div><div id="newsList"></div></div>
       <div class="official"><h3 style="margin-bottom:12px">Official sources</h3>
@@ -370,9 +370,10 @@ o.innerHTML='Taxable above AED 375,000: AED '+fmt(Math.max(0,a-375000))+'<br>Est
 document.getElementById('vatAmt').oninput=vat;document.getElementById('vatMode').onchange=vat;document.getElementById('ctAmt').oninput=ct;
 
 (function(){var st=document.getElementById('newsStatus'),list=document.getElementById('newsList');
-var feed='https://news.google.com/rss/search?q=UAE+VAT+OR+%22corporate+tax%22+OR+%22UAE+economy%22&hl=en-AE&gl=AE&ceid=AE:en';
+var q='(UAE VAT OR "UAE corporate tax" OR "Federal Tax Authority" OR "UAE e-invoicing" OR "UAE excise tax" OR "UAE Ministry of Finance" OR "Central Bank of the UAE" OR "UAE accounting" OR "UAE audit" OR IFRS UAE) when:30d';
+var feed='https://news.google.com/rss/search?q='+encodeURIComponent(q)+'&hl=en-AE&gl=AE&ceid=AE:en';
 fetch('https://api.rss2json.com/v1/api.json?rss_url='+encodeURIComponent(feed)).then(function(r){return r.json()}).then(function(d){
-if(!d.items||!d.items.length)throw 0;st.textContent='Latest headlines (opens the original publisher)';
+d.items=(d.items||[]).filter(function(it){return /(vat|tax|fta|financ|account|audit|invoice|ifrs|bank|budget|revenue|customs|excise|compliance|regulat)/i.test(it.title)&&!/\b(crime|fraud|scam|arrest|arrested|accident|killed|death|dead|murder|jail|police|missile|attack|fire|war|court|lawsuit)\b/i.test(it.title)});if(!d.items.length)throw 0;st.textContent='Latest UAE finance and accounting updates (opens the original publisher)';
 d.items.slice(0,6).forEach(function(it){var a=document.createElement('a');a.className='news-item';a.href=it.link;a.target='_blank';a.rel='noopener';
 var s=document.createElement('small');s.textContent=new Date(it.pubDate.replace(' ','T')+'Z').toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'});
 var t=document.createElement('div');t.textContent=it.title;a.appendChild(s);a.appendChild(t);list.appendChild(a)})
