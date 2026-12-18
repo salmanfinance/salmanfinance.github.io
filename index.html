@@ -107,7 +107,7 @@ footer b{color:var(--text);display:block;font-size:1.05rem}
   <ul id="menu">
     <li><a href="#about">About</a></li><li><a href="#experience">Experience</a></li><li><a href="#skills">Skills</a></li>
     <li><a href="#education">Education</a></li><li><a href="#awards">Awards</a></li><li><a href="#tools">UAE Tools</a></li>
-    <li><a href="#news">News</a></li><li><a href="#blog">Blog</a></li><li><a href="#contact">Contact</a></li>
+    <li><a href="#news">Sources</a></li><li><a href="#blog">Blog</a></li><li><a href="#contact">Contact</a></li>
   </ul>
 </div></nav>
 
@@ -278,17 +278,14 @@ footer b{color:var(--text);display:block;font-size:1.05rem}
 
 <section id="news" class="alt">
   <div class="wrap">
-    <div class="center"><span class="tag">Stay updated · New</span><h2>UAE & Finance <span>News</span></h2>
-    <p class="sub">Finance and accounting updates for UAE professionals: VAT, corporate tax, e-invoicing and regulations, plus the official sources I follow.</p></div>
-    <div class="grid g2">
-      <div><div id="newsStatus">Loading latest headlines…</div><div id="newsList"></div></div>
-      <div class="official"><h3 style="margin-bottom:12px">Official sources</h3>
-        <a class="news-item" href="https://tax.gov.ae" target="_blank" rel="noopener"><div>Federal Tax Authority (FTA)</div><span>↗</span></a>
-        <a class="news-item" href="https://mof.gov.ae" target="_blank" rel="noopener"><div>Ministry of Finance, UAE</div><span>↗</span></a>
-        <a class="news-item" href="https://www.centralbank.ae" target="_blank" rel="noopener"><div>Central Bank of the UAE</div><span>↗</span></a>
-        <a class="news-item" href="https://www.dfm.ae" target="_blank" rel="noopener"><div>Dubai Financial Market</div><span>↗</span></a>
-        <a class="news-item" href="https://www.adx.ae" target="_blank" rel="noopener"><div>Abu Dhabi Securities Exchange</div><span>↗</span></a>
-      </div>
+    <div class="center"><span class="tag">Stay updated</span><h2>UAE Finance <span>Official Sources</span></h2>
+    <p class="sub">Official UAE government and market websites I follow for tax, VAT, finance and economy updates.</p></div>
+    <div class="grid g3 official">
+      <a class="news-item" href="https://tax.gov.ae" target="_blank" rel="noopener"><div>Federal Tax Authority (FTA)<br><small>VAT, corporate tax and excise guidance</small></div><span>↗</span></a>
+      <a class="news-item" href="https://mof.gov.ae" target="_blank" rel="noopener"><div>Ministry of Finance, UAE<br><small>Federal budget, policies and tax laws</small></div><span>↗</span></a>
+      <a class="news-item" href="https://www.centralbank.ae" target="_blank" rel="noopener"><div>Central Bank of the UAE<br><small>Banking regulation and monetary policy</small></div><span>↗</span></a>
+      <a class="news-item" href="https://www.dfm.ae" target="_blank" rel="noopener"><div>Dubai Financial Market<br><small>Dubai stock market</small></div><span>↗</span></a>
+      <a class="news-item" href="https://www.adx.ae" target="_blank" rel="noopener"><div>Abu Dhabi Securities Exchange<br><small>Abu Dhabi stock exchange</small></div><span>↗</span></a>
     </div>
   </div>
 </section>
@@ -368,16 +365,6 @@ if(isNaN(a)||a<0){o.textContent='Enter taxable income to see the estimate.';retu
 var tax=a>375000?(a-375000)*.09:0;
 o.innerHTML='Taxable above AED 375,000: AED '+fmt(Math.max(0,a-375000))+'<br>Estimated tax (9%): <b>AED '+fmt(tax)+'</b><br>Net after tax: <b>AED '+fmt(a-tax)+'</b>'}
 document.getElementById('vatAmt').oninput=vat;document.getElementById('vatMode').onchange=vat;document.getElementById('ctAmt').oninput=ct;
-
-(function(){var st=document.getElementById('newsStatus'),list=document.getElementById('newsList');
-var q='(UAE VAT OR "UAE corporate tax" OR "Federal Tax Authority" OR "UAE e-invoicing" OR "UAE excise tax" OR "UAE Ministry of Finance" OR "Central Bank of the UAE" OR "UAE accounting" OR "UAE audit" OR IFRS UAE) when:30d';
-var feed='https://news.google.com/rss/search?q='+encodeURIComponent(q)+'&hl=en-AE&gl=AE&ceid=AE:en';
-fetch('https://api.rss2json.com/v1/api.json?rss_url='+encodeURIComponent(feed)).then(function(r){return r.json()}).then(function(d){
-d.items=(d.items||[]).filter(function(it){return /(uae|emirat|dubai|abu dhabi|\bfta\b|gcc|gulf|middle east)/i.test(it.title)&&/(vat|tax|fta|financ|account|audit|invoice|ifrs|bank|budget|revenue|customs|excise|compliance|regulat)/i.test(it.title)&&!/\b(crime|fraud|scam|arrest|arrested|accident|killed|death|dead|murder|jail|police|missile|attack|fire|war|court|lawsuit)\b/i.test(it.title)});if(!d.items.length)throw 0;st.textContent='Latest UAE finance and accounting updates (opens the original publisher)';
-d.items.slice(0,6).forEach(function(it){var a=document.createElement('a');a.className='news-item';a.href=it.link;a.target='_blank';a.rel='noopener';
-var s=document.createElement('small');s.textContent=new Date(it.pubDate.replace(' ','T')+'Z').toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'});
-var t=document.createElement('div');t.textContent=it.title;a.appendChild(s);a.appendChild(t);list.appendChild(a)})
-}).catch(function(){st.textContent='Live headlines are unavailable right now. Please use the official sources on the right.'})})();
 
 (function(){var canvas=document.getElementById('c3d');
 if(!window.THREE||window.matchMedia('(prefers-reduced-motion:reduce)').matches)return;
